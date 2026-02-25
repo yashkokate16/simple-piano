@@ -14,7 +14,7 @@ html, body{
     gap: 10px;
 }
 #piano{
-    width: 204px;
+    width: 210px;
     height: 150px;  
     border-right: 1px solid black;
     display: flex;
